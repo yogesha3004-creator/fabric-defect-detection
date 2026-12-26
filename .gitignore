@@ -1,0 +1,16 @@
+# Python caches & virtualenvs
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Downloaded datasets, cached embeddings, and generated outputs (580+ MB)
+data/
+outputs/
+*.npz
+*.pkl
+*.zip
+*.mp4
+*.avi
+*.mov
